@@ -9,12 +9,12 @@ class Program
     {
         _updater = new Updater( new UpdaterSettings()
         {
-            DownloadFolder = settings.Default.DownloadFolder,
-            RuntimeExe = settings.Default.RuntimeExe,
-            ServiceName = settings.Default.ServiceName,
-            StartProcessAfterInstall = settings.Default.StartProcessAfterInstall,
-            UpdateConfigUri = settings.Default.UpdateConfigUri,
-            WaitForExitMillseconds = settings.Default.WaitForExitMillseconds
+            DownloadFolder = "patches",
+            RuntimeExe = "myexe.exe",
+            ServiceName = "W32Time",
+            StartProcessAfterInstall = true,
+            UpdateConfigUri = "http://foo.bar/updates/updateconfig.xml",
+            WaitForExitMillseconds = 30000
         } );
         _updater.PropertyChanged += new PropertyChangedEventHandler( updater_PropertyChanged );
 
